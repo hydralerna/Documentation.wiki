@@ -5,7 +5,7 @@
 ## Table
 
 ### Creation
-* Creates a table
+* Create a table
 
 
 ``` Lua
@@ -21,8 +21,8 @@ for k, v in pairs(t1) do
   print(k, v)
 end
 ```
-
 output
+
 > 1  0  
 > 2  0  
 > 3  32  
@@ -33,7 +33,15 @@ output
 > 8  8  
 > 9  64  
 
- 
+
+* using concatenation
+
+``` Lua
+print(table.concat(t1, ", "))
+```
+Output
+
+> 0, 0, 32, 64, 4, 32, 16, 8, 64
 
 
 
