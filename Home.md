@@ -2,6 +2,46 @@
 
 ***
 
+## Print
+
+* Print a message into the console
+
+``` Lua
+print("Hello World")
+``` 
+output
+> Hello World
+
+* Print messages into the console
+
+``` Lua
+print("Hello", "How are you?", " I’m good", "No comma in my result.", "Indeed, except this one.")
+``` 
+output
+> Hello How are you? I’m good No comma in my result. Indeed, except this one.
+```   
+
+* Print and use the variables
+
+``` Lua
+var1 = "Hello World"
+print(var1)
+```   
+output
+Hello World
+
+
+``` Lua
+var3 = "- I’m good, thanks. And you?"
+var2 = "- How are you?"
+print(var2)
+print(var3)
+``` 
+output
+How are you?
+I’m good, thanks. And you?
+
+
 ## Table
 
 ### Creation
