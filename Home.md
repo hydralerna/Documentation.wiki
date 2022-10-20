@@ -2,6 +2,7 @@
 
 ***
 
+
 ## Print
 
 * Print a message into the console
@@ -9,7 +10,7 @@
 ``` Lua
 print("Hello World")
 ``` 
-output
+*output*
 > Hello World
 
 * Print messages into the console
@@ -17,7 +18,7 @@ output
 ``` Lua
 print("Hello", "How are you?", " I’m good", "No comma in my result.", "Indeed, except this one.")
 ``` 
-output
+*output*
 > Hello How are you? I’m good No comma in my result. Indeed, except this one.
 ```   
 
@@ -27,8 +28,8 @@ output
 var1 = "Hello World"
 print(var1)
 ```   
-output
-Hello World
+*output*
+> Hello World
 
 
 ``` Lua
@@ -37,9 +38,11 @@ var2 = "- How are you?"
 print(var2)
 print(var3)
 ``` 
-output
+*output*
 How are you?
 I’m good, thanks. And you?
+
+
 
 
 ## Table
@@ -62,7 +65,7 @@ for k, v in pairs(t1) do
   print(k, v)
 end
 ```
-output
+*output*
 
 > 1  0  
 > 2  0  
@@ -80,7 +83,7 @@ output
 ``` Lua
 print(table.concat(t1, ", "))
 ```
-Output
+*output*
 
 > 0, 0, 32, 64, 4, 32, 16, 8, 64
 
@@ -110,11 +113,8 @@ table.sort(t3)
 ``` Lua
 print(table.concat(t3, ", "))
 ```
-output
+*output*
 > 0, 4, 8, 16, 32, 64
-
-
-
 
 
 
