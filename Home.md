@@ -20,15 +20,14 @@ print("Hello", "How are you?", " I’m good", "No comma in my result.", "Indeed,
 ``` 
 *output*
 > Hello How are you? I’m good No comma in my result. Indeed, except this one.
-```   
 
-* Print and use the variables
+* Print and use the variables  
 
 ``` Lua
 var1 = "Hello World"
 print(var1)
 ```   
-*output*
+*output*  
 > Hello World
 
 
@@ -39,8 +38,8 @@ print(var2)
 print(var3)
 ``` 
 *output*
-How are you?
-I’m good, thanks. And you?
+> - How are you?
+> - I’m good, thanks. And you?
 
 
 
