@@ -10,7 +10,8 @@
 
 ``` Lua
 t1 = {0, 0, 32, 64, 4, 32, 16, 8, 64}
-```
+```   
+
 
 ### Read a table
 
@@ -44,9 +45,31 @@ Output
 > 0, 0, 32, 64, 4, 32, 16, 8, 64
 
 
+### Remove duplicates and sort a table   
 
 
+* Remove duplicates
 
+``` Lua
+t2 = {} 
+for _, v in pairs(t1) do
+    t2[v] = v
+end
+t3 = {}
+for k in pairs(t2) do
+	t3[#t3 +1] = k
+end
+
+```
+* Sort
+``` Lua
+table.sort(t3)
+```
+output
+``` Lua
+print(table.concat(t3, ", "))
+```
+> 0, 4, 8, 16, 32, 64
 
 
 
