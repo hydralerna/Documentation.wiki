@@ -65,10 +65,11 @@ end
 ``` Lua
 table.sort(t3)
 ```
-output
+* Print the result
 ``` Lua
 print(table.concat(t3, ", "))
 ```
+output
 > 0, 4, 8, 16, 32, 64
 
 
