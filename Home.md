@@ -47,6 +47,7 @@ Output
 
 ### Remove duplicates and sort a table   
 
+(Example with our table t1)
 
 * Remove duplicates
 
